@@ -1,327 +1,178 @@
 <!DOCTYPE html>
 <html lang="en">
-
 <head>
-    <!-- basic -->
-    <meta charset="utf-8">
-    <meta http-equiv="X-UA-Compatible" content="IE=edge">
-    <!-- mobile metas -->
-    <meta name="viewport" content="width=device-width, initial-scale=1">
-    <meta name="viewport" content="initial-scale=1, maximum-scale=1">
-    <!-- site metas -->
-    <title>Edura Hub - Class 10</title>
-    <meta name="keywords" content="">
-    <meta name="description" content="">
-    <meta name="author" content="">
-    <!-- bootstrap css -->
-    <link rel="stylesheet" href="css/bootstrap.min.css">
-    <!-- style css -->
-    <link rel="stylesheet" href="css/style.css">
-    <!-- Sky Blue Theme CSS -->
-    <link rel="stylesheet" href="css/theme-sky-blue.css">
-    <!-- Responsive-->
-    <link rel="stylesheet" href="css/responsive.css">
-    <!-- fevicon -->
-    <!-- <link rel="icon" href="images/fevicon.png" type="image/gif" /> -->
-    <!-- Scrollbar Custom CSS -->
-    <link rel="stylesheet" href="css/jquery.mCustomScrollbar.min.css">
-    <!-- Tweaks for older IEs-->
-    <!--[if lt IE 9]>
-      <script src="https://oss.maxcdn.com/html5shiv/3.7.3/html5shiv.min.js"></script>
-      <script src="https://oss.maxcdn.com/respond/1.4.2/respond.min.js"></script><![endif]-->
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Class 10 Dashboard — Edura Hub | NCERT Notes, Videos, Exemplar &amp; SQPs</title>
+  <meta name="description" content="Complete Class 10 CBSE & NCERT 2026–27 study dashboard with chapter-wise PDFs, notes, videos, Exemplar problems, and official Sample Papers for Science, Maths, Social Science, English, Hindi A, and Computer Applications.">
+  <meta name="theme-color" content="#0F172A">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@700;800&display=swap">
+  <link rel="icon" type="image/svg+xml" href="favicon.svg">
+  <link rel="stylesheet" href="css/edura.css">
 </head>
-<!-- body -->
+<body>
+  <a class="skip-link" href="#main">Skip to main content</a>
 
-<body class="main-layout inner_page meet_page">
-    <!-- loader  -->
-    <div class="loader_bg">
-        <div class="loader"><img src="images/loading.gif" alt="#" /></div>
+  <header class="site-header">
+    <div class="container nav-bar">
+      <a class="brand" href="index.html" aria-label="Edura Hub Home">
+        <span class="brand-mark" aria-hidden="true">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 10v6M2 10l10-5 10 5-10 5z"/><path d="M6 12v5c3 3 9 3 12 0v-5"/></svg>
+        </span>
+        <span>Edura<span class="brand-accent">Hub</span></span>
+      </a>
+      <nav aria-label="Primary navigation">
+        <ul class="nav-links" id="navLinks">
+          <li><a href="index.html">Home</a></li>
+          <li><a href="courses.html">Courses</a></li>
+          <li><a href="class10.html" class="active" aria-current="page">Class 10</a></li>
+          <li><a href="class11.html">Class 11</a></li>
+          <li><a href="class12.html">Class 12</a></li>
+          <li><a href="aboutus.html">About</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
+      </nav>
+      <div class="nav-actions">
+        <button type="button" class="saved-btn" id="openSavedBtn" aria-controls="savedDrawer">
+          <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M19 21l-7-5-7 5V5a2 2 0 0 1 2-2h10a2 2 0 0 1 2 2z"/></svg>
+          <span>Saved</span>
+          <span class="saved-count" data-saved-count>0</span>
+        </button>
+        <button type="button" class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="navLinks" aria-label="Toggle navigation menu">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><line x1="3" y1="6" x2="21" y2="6"/><line x1="3" y1="12" x2="21" y2="12"/><line x1="3" y1="18" x2="21" y2="18"/></svg>
+        </button>
+      </div>
     </div>
-    <!-- end loader -->
-    <!-- header -->
-    <header>
-        <!-- header inner -->
-        <div class="header">
-            <div class="container">
-                <div class="row">
-                    <div class="col-xl-3 col-lg-3 col-md-3 col-sm-3 col logo_section">
-                        <div class="full">
-                            <div class="center-desk">
-                                <div class="logo"> <a href="index.html"><span class="namex">Edura-HUB</span></a> </div>
-                            </div>
-                        </div>
-                    </div>
-                    <div class="col-xl-9 col-lg-9 col-md-9 col-sm-9">
-                        <div class="menu-area">
-                            <div class="limit-box">
-                                <nav class="main-menu">
-                                    <ul class="menu-area-main">
-                                        <li> <a href="index.html">Home</a> </li>
-                                        <li> <a href="aboutus.html">About us</a> </li>
-                                        <li> <a href="courses.html">Courses</a> </li>
-                                        <li> <a href="whatwedo.html"> What we do</a> </li>
-                                        <li> <a href="contact.html">Contact us</a> </li>
-                                        <li> <a href="contact.html">Login </a> </li>
-                                        <li class="mean-last"> <a href="#"><img src="images/search_icon.png" alt="#" /></a> </li>
-                                        <li class="mean-last"> <a href="#"><img src="images/top-icon.png" alt="#" /></a> </li>
-                                    </ul>
-                                </nav>
-                            </div>
-                        </div>
-                    </div>
-                </div>
-            </div>
-        </div>
-        <!-- end header inner -->
-    </header>
-    <!-- end header -->
+  </header>
 
-    <!-- Hero Section -->
-    <div style="background: linear-gradient(135deg, #0F172A 0%, #0284C7 100%); padding: 80px 0; text-align: center; position: relative; overflow: hidden;">
-        <div style="position: absolute; top: 0; left: 0; right: 0; bottom: 0; opacity: 0.1;">
-            <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1440 320" style="width: 100%; height: 100%;"><path fill="#fff" d="M0,96L48,112C96,128,192,160,288,160C384,160,480,128,576,122.7C672,117,768,139,864,144C960,149,1056,139,1152,128C1248,117,1344,107,1392,101.3L1440,96L1440,320L1392,320C1344,320,1248,320,1152,320C1056,320,960,320,864,320C768,320,672,320,576,320C480,320,384,320,288,320C192,320,96,320,48,320L0,320Z"></path></svg>
+  <main id="main">
+    <section class="page-hero">
+      <div class="container class-hero-row">
+        <div>
+          <nav class="breadcrumb" aria-label="Breadcrumb">
+            <a href="index.html">Home</a>
+            <span aria-hidden="true">/</span>
+            <a href="courses.html">Courses</a>
+            <span aria-hidden="true">/</span>
+            <span>Class 10</span>
+          </nav>
+          <h1>Class 10 Study Dashboard</h1>
+          <p>CBSE Secondary Board Exam Hub aligned to the rationalised 2026–27 NCERT curriculum.</p>
         </div>
-        <div class="container" style="position: relative; z-index: 1;">
-            <h1 style="font-size: 52px; font-weight: 700; color: #fff; margin-bottom: 20px;">Class 10 📚</h1>
-            <p style="font-size: 18px; color: #E0F2FE; max-width: 600px; margin: 0 auto;">Comprehensive study materials for NCERT Class 10 with Physics, Chemistry, Maths, English, and Computer Science</p>
+        <div class="class-stats">
+          <div class="class-stat"><strong id="statSubjects">6</strong><span>Subjects</span></div>
+          <div class="class-stat"><strong id="statChapters">83</strong><span>Chapters &amp; Units</span></div>
+          <div class="class-stat"><strong>2026–27</strong><span>Official SQPs</span></div>
         </div>
+      </div>
+    </section>
+
+    <section class="dashboard-shell" id="dashboardRoot" data-class="class10">
+      <div class="container">
+        <div class="progress-banner">
+          <div class="progress-info">
+            <strong>Your Class 10 Progress</strong>
+            <span id="progressText">0 of 83 chapters marked complete</span>
+          </div>
+          <div class="progress-bar-wrap">
+            <div class="progress-track" role="progressbar" aria-label="Class 10 completion progress">
+              <div class="progress-fill" id="progressFill"></div>
+            </div>
+            <span class="progress-pct" id="progressPct">0%</span>
+          </div>
+        </div>
+
+        <div class="subject-grid" id="subjectGrid" role="region" aria-label="Select subject"></div>
+
+        <div class="board-strip" id="boardStrip" role="region" aria-label="Official exam resources"></div>
+
+        <div class="toolbar">
+          <div class="search-box">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="11" cy="11" r="8"/><line x1="21" y1="21" x2="16.65" y2="16.65"/></svg>
+            <label class="sr-only" for="chapterSearch">Search chapters or topics</label>
+            <input type="search" id="chapterSearch" placeholder="Search chapter or topic…">
+          </div>
+          <label class="sr-only" for="bookFilter">Filter by book or unit</label>
+          <select id="bookFilter" class="filter-select" aria-label="Filter by book or unit"></select>
+          <div class="resource-tabs" id="resourceTabs" role="group" aria-label="Filter by resource type">
+            <button type="button" class="tab-btn active" data-resource-filter="all">All</button>
+            <button type="button" class="tab-btn" data-resource-filter="notes">Notes &amp; PDF</button>
+            <button type="button" class="tab-btn" data-resource-filter="video">Videos</button>
+            <button type="button" class="tab-btn" data-resource-filter="practice">Practice</button>
+            <button type="button" class="tab-btn" data-resource-filter="pyq">PYQs / SQP</button>
+          </div>
+        </div>
+
+        <div class="results-meta" id="resultsMeta" aria-live="polite"></div>
+        <div class="chapter-list" id="chapterList"></div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-about">
+          <a class="brand" href="index.html">
+            <span class="brand-mark" aria-hidden="true">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 10v6M2 10l10-5 10 5-10 5z"/><path d="M6 12v5c3 3 9 3 12 0v-5"/></svg>
+            </span>
+            <span>Edura<span class="brand-accent">Hub</span></span>
+          </a>
+          <p>Free, privacy-respecting NCERT and CBSE study hub built for Class 10, 11, and 12 students across India.</p>
+        </div>
+        <div>
+          <h3>Classes</h3>
+          <ul class="footer-links">
+            <li><a href="class10.html">Class 10 Dashboard</a></li>
+            <li><a href="class11.html">Class 11 Dashboard</a></li>
+            <li><a href="class12.html">Class 12 Dashboard</a></li>
+            <li><a href="eng.html">English Literature Hub</a></li>
+          </ul>
+        </div>
+        <div>
+          <h3>Platform</h3>
+          <ul class="footer-links">
+            <li><a href="courses.html">All Courses</a></li>
+            <li><a href="aboutus.html">About Us</a></li>
+            <li><a href="whatwedo.html">What We Do</a></li>
+            <li><a href="contact.html">Contact Us</a></li>
+          </ul>
+        </div>
+        <div>
+          <h3>Connect</h3>
+          <ul class="footer-links">
+            <li><a href="mailto:niteshsingh15151@gmail.com">niteshsingh15151@gmail.com</a></li>
+            <li><a href="https://github.com/niteshctz25" target="_blank" rel="noopener noreferrer">GitHub</a></li>
+            <li><a href="https://www.linkedin.com/in/nitesh-singh-3505861a2/" target="_blank" rel="noopener noreferrer">LinkedIn</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <span>&copy; 2026 Edura Hub. Built for students.</span>
+        <span>Aligned with NCERT &amp; CBSE 2026–27 Rationalised Curriculum</span>
+      </div>
     </div>
-    <!-- End Hero Section -->
+  </footer>
 
-    <!-- Overview Section -->
-    <div style="background: linear-gradient(135deg, #F8FAFC 0%, #F0F9FF 100%); padding: 80px 0;">
-        <div class="container">
-            <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 30px; text-align: center;">
-                <div style="background: white; padding: 30px; border-radius: 12px; border-left: 4px solid #0284C7; box-shadow: 0 4px 12px rgba(2, 132, 199, 0.08);">
-                    <div style="font-size: 48px; margin-bottom: 15px;">📚</div>
-                    <h4 style="color: #0284C7; font-size: 20px; font-weight: 700; margin-bottom: 10px;">7 Subjects</h4>
-                    <p style="color: #475569; font-size: 14px; margin: 0;">Complete coverage of all core subjects</p>
-                </div>
-                <div style="background: white; padding: 30px; border-radius: 12px; border-left: 4px solid #0369A1; box-shadow: 0 4px 12px rgba(2, 132, 199, 0.08);">
-                    <div style="font-size: 48px; margin-bottom: 15px;">🎬</div>
-                    <h4 style="color: #0369A1; font-size: 20px; font-weight: 700; margin-bottom: 10px;">Expert Videos</h4>
-                    <p style="color: #475569; font-size: 14px; margin: 0;">High-quality video lectures for every chapter</p>
-                </div>
-                <div style="background: white; padding: 30px; border-radius: 12px; border-left: 4px solid #38BFEF; box-shadow: 0 4px 12px rgba(2, 132, 199, 0.08);">
-                    <div style="font-size: 48px; margin-bottom: 15px;">📖</div>
-                    <h4 style="color: #38BFEF; font-size: 20px; font-weight: 700; margin-bottom: 10px;">Study Notes</h4>
-                    <p style="color: #475569; font-size: 14px; margin: 0;">Comprehensive downloadable notes</p>
-                </div>
-            </div>
-        </div>
+  <div class="drawer-backdrop" id="savedBackdrop"></div>
+  <aside class="drawer" id="savedDrawer" aria-hidden="true" aria-labelledby="savedDrawerTitle" role="dialog">
+    <div class="drawer-header">
+      <h2 id="savedDrawerTitle">Saved Chapters</h2>
+      <button type="button" class="icon-btn" id="closeSavedBtn" aria-label="Close saved chapters">
+        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><line x1="18" y1="6" x2="6" y2="18"/><line x1="6" y1="6" x2="18" y2="18"/></svg>
+      </button>
     </div>
-
-    <!-- Subject Tabs Navigation -->
-    <div style="background: white; padding: 40px 0; border-bottom: 2px solid #E0E7FF;">
-        <div class="container">
-            <div style="display: flex; flex-wrap: wrap; gap: 15px; justify-content: center;">
-                <button onclick="document.getElementById('physicsSection').scrollIntoView({behavior:'smooth'})" style="padding: 12px 24px; background: linear-gradient(135deg, #0284C7 0%, #0369A1 100%); color: white; border: none; border-radius: 8px; font-weight: 700; cursor: pointer; transition: all 0.3s ease; font-size: 15px;" onmouseover="this.style.transform='translateY(-3px)'; this.style.boxShadow='0 8px 20px rgba(2, 132, 199, 0.25)'" onmouseout="this.style.transform='translateY(0)'; this.style.boxShadow='none'">⚗️ Physics</button>
-                <button onclick="document.getElementById('chemSection').scrollIntoView({behavior:'smooth'})" style="padding: 12px 24px; background: linear-gradient(135deg, #0369A1 0%, #38BFEF 100%); color: white; border: none; border-radius: 8px; font-weight: 700; cursor: pointer; transition: all 0.3s ease; font-size: 15px;" onmouseover="this.style.transform='translateY(-3px)'; this.style.boxShadow='0 8px 20px rgba(3, 105, 161, 0.25)'" onmouseout="this.style.transform='translateY(0)'; this.style.boxShadow='none'">🧪 Chemistry</button>
-                <button onclick="document.getElementById('mathSection').scrollIntoView({behavior:'smooth'})" style="padding: 12px 24px; background: linear-gradient(135deg, #38BFEF 0%, #0284C7 100%); color: white; border: none; border-radius: 8px; font-weight: 700; cursor: pointer; transition: all 0.3s ease; font-size: 15px;" onmouseover="this.style.transform='translateY(-3px)'; this.style.boxShadow='0 8px 20px rgba(56, 191, 239, 0.25)'" onmouseout="this.style.transform='translateY(0)'; this.style.boxShadow='none'">🔢 Maths</button>
-                <button onclick="document.getElementById('engSection').scrollIntoView({behavior:'smooth'})" style="padding: 12px 24px; background: linear-gradient(135deg, #0284C7 0%, #0369A1 100%); color: white; border: none; border-radius: 8px; font-weight: 700; cursor: pointer; transition: all 0.3s ease; font-size: 15px;" onmouseover="this.style.transform='translateY(-3px)'; this.style.boxShadow='0 8px 20px rgba(2, 132, 199, 0.25)'" onmouseout="this.style.transform='translateY(0)'; this.style.boxShadow='none'">📚 English</button>
-                <button onclick="document.getElementById('hindiSection').scrollIntoView({behavior:'smooth'})" style="padding: 12px 24px; background: linear-gradient(135deg, #0369A1 0%, #38BFEF 100%); color: white; border: none; border-radius: 8px; font-weight: 700; cursor: pointer; transition: all 0.3s ease; font-size: 15px;" onmouseover="this.style.transform='translateY(-3px)'; this.style.boxShadow='0 8px 20px rgba(3, 105, 161, 0.25)'" onmouseout="this.style.transform='translateY(0)'; this.style.boxShadow='none'">🗣️ Hindi</button>
-                <button onclick="document.getElementById('sciSection').scrollIntoView({behavior:'smooth'})" style="padding: 12px 24px; background: linear-gradient(135deg, #38BFEF 0%, #0284C7 100%); color: white; border: none; border-radius: 8px; font-weight: 700; cursor: pointer; transition: all 0.3s ease; font-size: 15px;" onmouseover="this.style.transform='translateY(-3px)'; this.style.boxShadow='0 8px 20px rgba(56, 191, 239, 0.25)'" onmouseout="this.style.transform='translateY(0)'; this.style.boxShadow='none'">🌍 Social Sci</button>
-                <button onclick="document.getElementById('csSection').scrollIntoView({behavior:'smooth'})" style="padding: 12px 24px; background: linear-gradient(135deg, #0284C7 0%, #0369A1 100%); color: white; border: none; border-radius: 8px; font-weight: 700; cursor: pointer; transition: all 0.3s ease; font-size: 15px;" onmouseover="this.style.transform='translateY(-3px)'; this.style.boxShadow='0 8px 20px rgba(2, 132, 199, 0.25)'" onmouseout="this.style.transform='translateY(0)'; this.style.boxShadow='none'">💻 Comp Sci</button>
-            </div>
-        </div>
+    <div class="drawer-body" id="savedDrawerBody"></div>
+    <div class="drawer-footer">
+      <span class="saved-item-sub">Stored locally in your browser</span>
+      <button type="button" class="btn btn-outline btn-sm" id="clearSavedBtn">Clear All</button>
     </div>
+  </aside>
 
-    <!-- Physics Section -->
-    <div id="physicsSection" style="padding: 60px 0; background: white;">
-        <div class="container">
-            <div style="background: linear-gradient(135deg, #0284C7 0%, #0369A1 100%); color: white; padding: 30px; border-radius: 12px; margin-bottom: 40px;">
-                <h2 style="font-size: 36px; font-weight: 700; margin-bottom: 10px; color: white;">⚗️ Physics</h2>
-                <p style="font-size: 15px; color: #E0F2FE; margin: 0;">Master the fundamentals of physics with comprehensive resources</p>
-            </div>
-            <div class="container-fluid" style="background: white;">
-                <table class="table table-responsive-md table-hover" style="border-collapse: separate; border-spacing: 0 12px;">
-                    <tbody id="physics"></tbody>
-                </table>
-            </div>
-        </div>
-    </div>
-
-    <!-- Chemistry Section -->
-    <div id="chemSection" style="padding: 60px 0; background: linear-gradient(135deg, #F8FAFC 0%, #F0F9FF 100%);">
-        <div class="container">
-            <div style="background: linear-gradient(135deg, #0369A1 0%, #38BFEF 100%); color: white; padding: 30px; border-radius: 12px; margin-bottom: 40px;">
-                <h2 style="font-size: 36px; font-weight: 700; margin-bottom: 10px; color: white;">🧪 Chemistry</h2>
-                <p style="font-size: 15px; color: #E0F2FE; margin: 0;">Explore the world of chemistry with expert guidance</p>
-            </div>
-            <div class="container-fluid" style="background: white; padding: 20px; border-radius: 12px;">
-                <table class="table table-responsive-md table-hover" style="border-collapse: separate; border-spacing: 0 12px;">
-                    <tbody id="chem"></tbody>
-                </table>
-            </div>
-        </div>
-    </div>
-
-    <!-- Maths Section -->
-    <div id="mathSection" style="padding: 60px 0; background: white;">
-        <div class="container">
-            <div style="background: linear-gradient(135deg, #38BFEF 0%, #0284C7 100%); color: white; padding: 30px; border-radius: 12px; margin-bottom: 40px;">
-                <h2 style="font-size: 36px; font-weight: 700; margin-bottom: 10px; color: white;">🔢 Mathematics</h2>
-                <p style="font-size: 15px; color: #E0F2FE; margin: 0;">Strengthen your problem-solving skills</p>
-            </div>
-            <div class="container-fluid" style="background: linear-gradient(135deg, #F8FAFC 0%, #F0F9FF 100%); padding: 20px; border-radius: 12px;">
-                <table class="table table-responsive-md table-hover" style="border-collapse: separate; border-spacing: 0 12px;">
-                    <tbody id="math"></tbody>
-                </table>
-            </div>
-        </div>
-    </div>
-
-    <!-- English Section -->
-    <div id="engSection" style="padding: 60px 0; background: linear-gradient(135deg, #F8FAFC 0%, #F0F9FF 100%);">
-        <div class="container">
-            <div style="background: linear-gradient(135deg, #0284C7 0%, #0369A1 100%); color: white; padding: 30px; border-radius: 12px; margin-bottom: 40px;">
-                <h2 style="font-size: 36px; font-weight: 700; margin-bottom: 10px; color: white;">📚 English</h2>
-                <p style="font-size: 15px; color: #E0F2FE; margin: 0;">Develop language skills with expert guidance</p>
-            </div>
-            <div class="container-fluid" style="background: white; padding: 20px; border-radius: 12px;">
-                <table class="table table-responsive-md table-hover" style="border-collapse: separate; border-spacing: 0 12px;">
-                    <tbody id="eng"></tbody>
-                </table>
-            </div>
-        </div>
-    </div>
-
-    <!-- Hindi Section -->
-    <div id="hindiSection" style="padding: 60px 0; background: white;">
-        <div class="container">
-            <div style="background: linear-gradient(135deg, #0369A1 0%, #38BFEF 100%); color: white; padding: 30px; border-radius: 12px; margin-bottom: 40px;">
-                <h2 style="font-size: 36px; font-weight: 700; margin-bottom: 10px; color: white;">🗣️ Hindi</h2>
-                <p style="font-size: 15px; color: #E0F2FE; margin: 0;">Master Hindi language and literature</p>
-            </div>
-            <div class="container-fluid" style="background: linear-gradient(135deg, #F8FAFC 0%, #F0F9FF 100%); padding: 20px; border-radius: 12px;">
-                <table class="table table-responsive-md table-hover" style="border-collapse: separate; border-spacing: 0 12px;">
-                    <tbody id="hindi"></tbody>
-                </table>
-            </div>
-        </div>
-    </div>
-
-    <!-- Social Science Section -->
-    <div id="sciSection" style="padding: 60px 0; background: linear-gradient(135deg, #F8FAFC 0%, #F0F9FF 100%);">
-        <div class="container">
-            <div style="background: linear-gradient(135deg, #38BFEF 0%, #0284C7 100%); color: white; padding: 30px; border-radius: 12px; margin-bottom: 40px;">
-                <h2 style="font-size: 36px; font-weight: 700; margin-bottom: 10px; color: white;">🌍 Social Science</h2>
-                <p style="font-size: 15px; color: #E0F2FE; margin: 0;">Understand society, history, and geography</p>
-            </div>
-            <div class="container-fluid" style="background: white; padding: 20px; border-radius: 12px;">
-                <table class="table table-responsive-md table-hover" style="border-collapse: separate; border-spacing: 0 12px;">
-                    <tbody id="socsc"></tbody>
-                </table>
-            </div>
-        </div>
-    </div>
-
-    <!-- Computer Science Section -->
-    <div id="csSection" style="padding: 60px 0; background: white;">
-        <div class="container">
-            <div style="background: linear-gradient(135deg, #0284C7 0%, #0369A1 100%); color: white; padding: 30px; border-radius: 12px; margin-bottom: 40px;">
-                <h2 style="font-size: 36px; font-weight: 700; margin-bottom: 10px; color: white;">💻 Computer Science</h2>
-                <p style="font-size: 15px; color: #E0F2FE; margin: 0;">Learn programming and technical concepts</p>
-            </div>
-            <div class="container-fluid" style="background: linear-gradient(135deg, #F8FAFC 0%, #F0F9FF 100%); padding: 20px; border-radius: 12px;">
-                <table class="table table-responsive-md table-hover" style="border-collapse: separate; border-spacing: 0 12px;">
-                    <tbody id="cs"></tbody>
-                </table>
-            </div>
-        </div>
-    </div>
-
-    <!-- footer -->
-    <footer style="background: linear-gradient(135deg, #0F172A 0%, #1E293B 50%, #0284C7 100%); color: #E0F2FE; padding: 60px 0 0;">
-        <div class="container">
-            <!-- Main Footer Content -->
-            <div class="row" style="padding: 40px 0; display: grid; grid-template-columns: repeat(auto-fit, minmax(250px, 1fr)); gap: 40px;">
-                <!-- Column 1: About Edura Hub -->
-                <div>
-                    <h4 style="color: #fff; font-weight: 700; font-size: 20px; margin-bottom: 20px;">Edura Hub</h4>
-                    <p style="color: #D1E7F5; font-size: 14px; line-height: 1.8; margin-bottom: 20px;">
-                        Your comprehensive online learning platform for NCERT-based education. Empowering students from Classes 10, 11, and 12 with expertly-curated video lectures and study materials.
-                    </p>
-                    <p style="color: #BAE6FD; font-size: 12px;">
-                        📍 Greater Noida, India
-                    </p>
-                </div>
-
-                <!-- Column 2: Quick Links -->
-                <div>
-                    <h4 style="color: #fff; font-weight: 700; font-size: 16px; margin-bottom: 20px;">Quick Links</h4>
-                    <ul style="list-style: none; padding: 0; margin: 0;">
-                        <li style="margin-bottom: 12px;"><a href="index.html" style="color: #BAE6FD; text-decoration: none; transition: all 0.3s ease; font-size: 14px;" onmouseover="this.style.color='#fff'" onmouseout="this.style.color='#BAE6FD'">→ Home</a></li>
-                        <li style="margin-bottom: 12px;"><a href="courses.html" style="color: #BAE6FD; text-decoration: none; transition: all 0.3s ease; font-size: 14px;" onmouseover="this.style.color='#fff'" onmouseout="this.style.color='#BAE6FD'">→ Courses</a></li>
-                        <li style="margin-bottom: 12px;"><a href="aboutus.html" style="color: #BAE6FD; text-decoration: none; transition: all 0.3s ease; font-size: 14px;" onmouseover="this.style.color='#fff'" onmouseout="this.style.color='#BAE6FD'">→ About Us</a></li>
-                        <li style="margin-bottom: 12px;"><a href="contact.html" style="color: #BAE6FD; text-decoration: none; transition: all 0.3s ease; font-size: 14px;" onmouseover="this.style.color='#fff'" onmouseout="this.style.color='#BAE6FD'">→ Contact</a></li>
-                    </ul>
-                </div>
-
-                <!-- Column 3: Resources -->
-                <div>
-                    <h4 style="color: #fff; font-weight: 700; font-size: 16px; margin-bottom: 20px;">Resources</h4>
-                    <ul style="list-style: none; padding: 0; margin: 0;">
-                        <li style="margin-bottom: 12px;"><a href="class10.html" style="color: #BAE6FD; text-decoration: none; transition: all 0.3s ease; font-size: 14px;" onmouseover="this.style.color='#fff'" onmouseout="this.style.color='#BAE6FD'">→ Class 10</a></li>
-                        <li style="margin-bottom: 12px;"><a href="class11.html" style="color: #BAE6FD; text-decoration: none; transition: all 0.3s ease; font-size: 14px;" onmouseover="this.style.color='#fff'" onmouseout="this.style.color='#BAE6FD'">→ Class 11</a></li>
-                        <li style="margin-bottom: 12px;"><a href="class12.html" style="color: #BAE6FD; text-decoration: none; transition: all 0.3s ease; font-size: 14px;" onmouseover="this.style.color='#fff'" onmouseout="this.style.color='#BAE6FD'">→ Class 12</a></li>
-                        <li style="margin-bottom: 12px;"><a href="whatwedo.html" style="color: #BAE6FD; text-decoration: none; transition: all 0.3s ease; font-size: 14px;" onmouseover="this.style.color='#fff'" onmouseout="this.style.color='#BAE6FD'">→ What We Do</a></li>
-                    </ul>
-                </div>
-
-                <!-- Column 4: Contact & Social -->
-                <div>
-                    <h4 style="color: #fff; font-weight: 700; font-size: 16px; margin-bottom: 20px;">Connect With Us</h4>
-                    <p style="color: #D1E7F5; font-size: 13px; margin-bottom: 3px;">📧 Email:</p>
-                    <a href="mailto:niteshsingh15151@gmail.com" style="color: #38BFEF; text-decoration: none; font-size: 14px; font-weight: 600; transition: all 0.3s ease;" onmouseover="this.style.color='#fff'" onmouseout="this.style.color='#38BFEF'">niteshsingh15151@gmail.com</a>
-                    
-                    <div style="margin-top: 25px;">
-                        <h5 style="color: #E0F2FE; font-weight: 700; font-size: 14px; margin-bottom: 15px; text-transform: uppercase; letter-spacing: 1px;">Follow Us</h5>
-                        <div style="display: grid; grid-template-columns: repeat(3, 1fr); gap: 12px;">
-                            <!-- GitHub -->
-                            <a href="https://github.com/niteshctz25" target="_blank" style="background: rgba(255, 255, 255, 0.1); border: 2px solid transparent; padding: 12px; border-radius: 10px; text-align: center; transition: all 0.3s ease; text-decoration: none; display: flex; flex-direction: column; align-items: center; gap: 6px;" onmouseover="this.style.background='rgba(2, 132, 199, 0.2)'; this.style.borderColor='#38BFEF'; this.style.transform='translateY(-4px)'" onmouseout="this.style.background='rgba(255, 255, 255, 0.1)'; this.style.borderColor='transparent'; this.style.transform='translateY(0)'">
-                                <span style="font-size: 24px;">💻</span>
-                                <span style="color: #BAE6FD; font-size: 11px; font-weight: 600;">GitHub</span>
-                            </a>
-                            
-                            <!-- LinkedIn -->
-                            <a href="https://www.linkedin.com/in/nitesh-singh-3505861a2/" target="_blank" style="background: rgba(255, 255, 255, 0.1); border: 2px solid transparent; padding: 12px; border-radius: 10px; text-align: center; transition: all 0.3s ease; text-decoration: none; display: flex; flex-direction: column; align-items: center; gap: 6px;" onmouseover="this.style.background='rgba(2, 132, 199, 0.2)'; this.style.borderColor='#38BFEF'; this.style.transform='translateY(-4px)'" onmouseout="this.style.background='rgba(255, 255, 255, 0.1)'; this.style.borderColor='transparent'; this.style.transform='translateY(0)'">
-                                <span style="font-size: 24px;">💼</span>
-                                <span style="color: #BAE6FD; font-size: 11px; font-weight: 600;">LinkedIn</span>
-                            </a>
-                            
-                            <!-- Instagram -->
-                            <a href="https://www.instagram.com/ne_tej_/" target="_blank" style="background: rgba(255, 255, 255, 0.1); border: 2px solid transparent; padding: 12px; border-radius: 10px; text-align: center; transition: all 0.3s ease; text-decoration: none; display: flex; flex-direction: column; align-items: center; gap: 6px;" onmouseover="this.style.background='rgba(2, 132, 199, 0.2)'; this.style.borderColor='#38BFEF'; this.style.transform='translateY(-4px)'" onmouseout="this.style.background='rgba(255, 255, 255, 0.1)'; this.style.borderColor='transparent'; this.style.transform='translateY(0)'">
-                                <span style="font-size: 24px;">📷</span>
-                                <span style="color: #BAE6FD; font-size: 11px; font-weight: 600;">Instagram</span>
-                            </a>
-                        </div>
-                    </div>
-                </div>
-            </div>
-
-            <!-- Divider -->
-            <div style="height: 1px; background: linear-gradient(90deg, transparent, rgba(255, 255, 255, 0.2), transparent); margin: 30px 0;"></div>
-
-            <!-- Bottom Footer -->
-            <div style="padding: 20px 0; text-align: center;">
-                <p style="color: #BAE6FD; font-size: 13px; margin-bottom: 8px;">© 2024 Edura Hub. All Rights Reserved. | Built with ❤️ for Students</p>
-                <p style="color: #64748B; font-size: 11px; margin: 0;">Empowering Education • NCERT Focused • Lifetime Access • Always Free</p>
-            </div>
-        </div>
-    </footer>
-    <!-- end footer -->
-    <!-- Javascript files-->
-    <script src="js/jquery.min.js"></script>
-    <script src="js/popper.min.js"></script>
-    <script src="js/bootstrap.bundle.min.js"></script>
-    <script src="js/jquery-3.0.0.min.js"></script>
-    <script src="js/plugin.js"></script>
-
-    <!-- sidebar -->
-    <script src="js/jquery.mCustomScrollbar.concat.min.js"></script>
-    <script src="js/custom.js"></script>
-
+  <script src="js/resources.js" defer></script>
+  <script src="js/app.js" defer></script>
 </body>
-
 </html>

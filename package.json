@@ -1,15 +1,15 @@
 {
-  "name": "edirahub",
-  "version": "1.0.0",
-  "description": "",
-  "main": "index.js",
+  "name": "edura-hub",
+  "version": "2.0.0",
+  "description": "Edura Hub - Free NCERT & CBSE E-Learning Platform for Classes 10, 11, and 12",
+  "main": "server.js",
+  "engines": {
+    "node": ">=18.0.0"
+  },
   "scripts": {
     "start": "node server.js",
-    "test": "echo \"Error: no test specified\" && exit 1"
+    "test": "node scripts/verify.js"
   },
-  "author": "",
-  "license": "ISC",
-  "dependencies": {
-    "firebase": "^8.2.3"
-  }
+  "author": "Edura Hub",
+  "license": "ISC"
 }

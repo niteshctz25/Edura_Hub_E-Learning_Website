@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>English Literature Hub — Edura Hub (Classes 10, 11 &amp; 12)</title>
+  <meta name="description" content="Quick access to NCERT English textbooks and chapter-wise study materials for Class 10 (First Flight &amp; Footprints), Class 11 (Hornbill &amp; Snapshots), and Class 12 (Flamingo &amp; Vistas).">
+  <meta name="theme-color" content="#0F172A">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@700;800&display=swap">
+  <link rel="icon" type="image/svg+xml" href="favicon.svg">
+  <link rel="stylesheet" href="css/edura.css">
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to main content</a>
+
+  <header class="site-header">
+    <div class="container nav-bar">
+      <a class="brand" href="index.html" aria-label="Edura Hub Home">
+        <span class="brand-mark" aria-hidden="true">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 10v6M2 10l10-5 10 5-10 5z"/><path d="M6 12v5c3 3 9 3 12 0v-5"/></svg>
+        </span>
+        <span>Edura<span class="brand-accent">Hub</span></span>
+      </a>
+      <nav aria-label="Primary navigation">
+        <ul class="nav-links" id="navLinks">
+          <li><a href="index.html">Home</a></li>
+          <li><a href="courses.html">Courses</a></li>
+          <li><a href="class10.html">Class 10</a></li>
+          <li><a href="class11.html">Class 11</a></li>
+          <li><a href="class12.html">Class 12</a></li>
+          <li><a href="aboutus.html">About</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
+      </nav>
+      <div class="nav-actions">
+        <button type="button" class="saved-btn" id="openSavedBtn" aria-controls="savedDrawer">
+          <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M19 21l-7-5-7 5V5a2 2 0 0 1 2-2h10a2 2 0 0 1 2 2z"/></svg>
+          <span>Saved</span>
+          <span class="saved-count" data-saved-count>0</span>
+        </button>
+        <button type="button" class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="navLinks" aria-label="Toggle navigation menu">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><line x1="3" y1="6" x2="21" y2="6"/><line x1="3" y1="12" x2="21" y2="12"/><line x1="3" y1="18" x2="21" y2="18"/></svg>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main id="main">
+    <section class="page-hero">
+      <div class="container">
+        <nav class="breadcrumb" aria-label="Breadcrumb">
+          <a href="index.html">Home</a>
+          <span aria-hidden="true">/</span>
+          <span>English Literature Hub</span>
+        </nav>
+        <h1>English Literature Hub</h1>
+        <p>Direct chapter-wise NCERT PDFs, summaries, lectures, and official 2026–27 CBSE Sample Papers for Classes 10, 11, and 12.</p>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container grid-3">
+        <article class="class-card">
+          <span class="class-tag emerald">Class 10</span>
+          <h3>First Flight &amp; Footprints</h3>
+          <p>All 9 prose chapters from First Flight and 9 supplementary stories from Footprints without Feet.</p>
+          <a class="btn btn-primary" href="class10.html?subject=english">Open Class 10 English</a>
+        </article>
+        <article class="class-card">
+          <span class="class-tag amber">Class 11</span>
+          <h3>Hornbill &amp; Snapshots</h3>
+          <p>Core prose chapters from Hornbill and all 5 supplementary chapters from Snapshots.</p>
+          <a class="btn btn-primary" href="class11.html?subject=english">Open Class 11 English</a>
+        </article>
+        <article class="class-card">
+          <span class="class-tag">Class 12</span>
+          <h3>Flamingo &amp; Vistas</h3>
+          <p>All 8 Flamingo prose chapters, the 5-poem anthology PDF, and all 6 Vistas chapters.</p>
+          <a class="btn btn-primary" href="class12.html?subject=english">Open Class 12 English</a>
+        </article>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-bottom">
+        <span>&copy; 2026 Edura Hub. Built for students.</span>
+        <span>Aligned with NCERT &amp; CBSE 2026–27 Rationalised Curriculum</span>
+      </div>
+    </div>
+  </footer>
+
+  <div class="drawer-backdrop" id="savedBackdrop"></div>
+  <aside class="drawer" id="savedDrawer" aria-hidden="true" aria-labelledby="savedDrawerTitle" role="dialog">
+    <div class="drawer-header">
+      <h2 id="savedDrawerTitle">Saved Chapters</h2>
+      <button type="button" class="icon-btn" id="closeSavedBtn" aria-label="Close saved chapters">
+        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><line x1="18" y1="6" x2="6" y2="18"/><line x1="6" y1="6" x2="18" y2="18"/></svg>
+      </button>
+    </div>
+    <div class="drawer-body" id="savedDrawerBody"></div>
+    <div class="drawer-footer">
+      <span class="saved-item-sub">Stored locally in your browser</span>
+      <button type="button" class="btn btn-outline btn-sm" id="clearSavedBtn">Clear All</button>
+    </div>
+  </aside>
+
+  <script src="js/resources.js" defer></script>
+  <script src="js/app.js" defer></script>
+</body>
+</html>
