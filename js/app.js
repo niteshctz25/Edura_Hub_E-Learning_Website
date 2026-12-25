@@ -592,15 +592,11 @@
     form.addEventListener('submit', (e) => {
       e.preventDefault();
       const name = (form.elements.name ? form.elements.name.value : '').trim();
-      const email = (form.elements.email ? form.elements.email.value : '').trim();
       const message = (form.elements.message ? form.elements.message.value : '').trim();
       const consent = form.elements.privacy ? form.elements.privacy.checked : true;
 
       if (name.length < 2) {
         return showStatus('error', 'Please enter your full name (at least 2 characters).');
-      }
-      if (!/^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/.test(email)) {
-        return showStatus('error', 'Please enter a valid email address.');
       }
       if (message.length < 10) {
         return showStatus('error', 'Please write a short message (at least 10 characters).');
@@ -610,12 +606,22 @@
       }
 
       const subject = form.elements.subject ? form.elements.subject.value : 'Edura Hub Inquiry';
-      const mailtoHref = 'mailto:niteshsingh15151@gmail.com?subject=' +
-        encodeURIComponent('[' + subject + '] from ' + name) +
-        '&body=' + encodeURIComponent('Name: ' + name + '\nEmail: ' + email + '\n\n' + message);
+      const issueUrl = 'https://github.com/niteshctz25/Edura_Hub_E-Learning_Website/issues/new?title=' +
+        encodeURIComponent('[' + subject + '] ' + name) +
+        '&body=' + encodeURIComponent('**Submitted by:** ' + name + '\n\n' + message);
 
-      showStatus('success', 'Message validated! Opening your email client to send it safely to niteshsingh15151@gmail.com. (Edura Hub does not store form data on unauthenticated servers.)');
-      window.location.href = mailtoHref;
+      if (status) {
+        status.className = 'form-status show success';
+        status.textContent = '';
+        status.appendChild(document.createTextNode('Draft ready! '));
+        status.appendChild(el('a', {
+          href: issueUrl,
+          target: '_blank',
+          rel: 'noopener noreferrer',
+          text: 'Open pre-filled GitHub Issue'
+        }));
+        status.appendChild(document.createTextNode(' to submit it directly (no personal details are stored by Edura Hub).'));
+      }
     });
   }
 
